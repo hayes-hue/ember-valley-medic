@@ -1,3 +1,7 @@
+// EMBER VALLEY MEDIC — desert-canyon dusk medical courier flights: 12 sorties, 4 aircraft,
+// 18 refits, 20 feats, 4 weather fronts and 8 interlocking systems (fuel, engine heat, icing,
+// cargo weight, airframe damage, crosswind, visibility/diversion, oil pressure). The entrypoint
+// below hands the static game/ folder and its screenshots to the judge as a dossier.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
